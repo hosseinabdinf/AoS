@@ -1,5 +1,5 @@
 # Ace of Spade
-This is the proof of concept implementation for Ace of Spade paper:
+This is the proof of concept implementation for "Ace of SPADE: Selective and PArtial DEcryption with Post-Quantum Security".
 
 ## Requirements
 The [Go programming language](https://go.dev/doc/install).
